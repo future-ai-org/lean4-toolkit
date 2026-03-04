@@ -98,7 +98,7 @@ run any other file inside `src/example/` following its command inside `Makefile`
 
 - ✅ [learn Lean from lean-lang.org](https://lean-lang.org/documentation/)
 - ✅ [Lean prover community](https://leanprover-community.github.io/)
-- 🟡 [Lean 4 documentation](https://leanprover.github.io/lean4/doc/)
+- ✅ [Lean 4 documentation](https://leanprover.github.io/lean4/doc/)
 - 🟡 [mathematics in Lean](https://leanprover-community.github.io/mathematics_in_lean/C01_Introduction.html)
 - 🟡 [learning mathematics with lean (videos)](https://www.youtube.com/playlist?list=PLgBHexwnIcduLcwinFhr8mHMk9WttUs4O)
 - 🟡 [theorem proving in Lean 4](https://leanprover.github.io/theorem_proving_in_lean4/)

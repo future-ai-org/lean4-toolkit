@@ -111,6 +111,7 @@ run any other file inside `src/example/` following its command inside `Makefile`
 - 🟡 [the mechanics of proof](https://hrmacbeth.github.io/math2001/#)
 - 🟡 [partial Lean formalization of analysis I](https://teorth.github.io/analysis/)
 - 🟡 [welcome to the natural number game](https://adam.math.hhu.de/#/g/leanprover-community/nng4)
+- 🟡 [cool tutorial xor and others](https://hashcloak.com/blog/tutorial-introduction-to-formal-verification-with-lean-(part-1))
 
 <br>
 
@@ -133,4 +134,4 @@ run any other file inside `src/example/` following its command inside `Makefile`
 - [AI safety via debate, by g. irving et al (2018)](https://arxiv.org/pdf/1805.00899)
     - *"in the debate game, it is harder to lie than to refute a lie"*
 - [meta's teaching AI advanced mathematical reasoning](https://ai.meta.com/blog/ai-math-theorem-proving/)
-    - *"our method, HyperTree Proof Search (HTPS), is trained on a dataset of successful mathematical proofs and then learns to generalize to new, very different kinds of problems. It was able to deduce a correct proof for an IMO problem that involved some arithmetic reduction to a finite number of cases"
+    - *"our method, HyperTree Proof Search (HTPS), is trained on a dataset of successful mathematical proofs and then learns to generalize to new, very different  kinds of problems. It was able to deduce a correct proof for an IMO problem that involved some arithmetic reduction to a finite number of cases"

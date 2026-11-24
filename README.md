@@ -1,8 +1,4 @@
-## 🔮 Lean 4 toolkit
-
-<br>
-
-> *this repository contains examples and explanations as i learn Lean 4 (a powerful theorem prover and programming language for the AI age)*
+## 🔮 Lean 4 Toolkit
 
 <br>
 
@@ -135,3 +131,9 @@ run any other file inside `src/example/` following its command inside `Makefile`
     - *"in the debate game, it is harder to lie than to refute a lie"*
 - [meta's teaching AI advanced mathematical reasoning](https://ai.meta.com/blog/ai-math-theorem-proving/)
     - *"our method, HyperTree Proof Search (HTPS), is trained on a dataset of successful mathematical proofs and then learns to generalize to new, very different  kinds of problems. It was able to deduce a correct proof for an IMO problem that involved some arithmetic reduction to a finite number of cases"
+
+<br>
+
+#### latest cool stuff
+
+- [the riemann handbook](https://github.com/tamnd/riemann-handbook)

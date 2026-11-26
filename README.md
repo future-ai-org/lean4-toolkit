@@ -136,4 +136,5 @@ run any other file inside `src/example/` following its command inside `Makefile`
 
 #### latest cool stuff
 
+- [VP ≠ VNP](https://github.com/openai/math/blob/main/lean/OAI/Computability/VPVNP/ClassSeparation.lean) (and [good explanation](https://www.youtube.com/watch?v=RPGa7u-Syo0))
 - [the riemann handbook](https://github.com/tamnd/riemann-handbook)

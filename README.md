@@ -134,7 +134,20 @@ run any other file inside `src/example/` following its command inside `Makefile`
 
 <br>
 
-#### latest cool stuff
+---
+
+### latest cool science stuff
+
+<br>
+
+- [Navier-Stokes Solution](https://openai.com/index/navier-stokes-solution/)
+
+- [Alpha-Genoma Atlas](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-atlas/)
+
+- [The Riemann Handbook](https://github.com/tamnd/riemann-handbook)
+
+- [Existence of Quantum Yang-Mills Theory](https://www.kitp.ucsb.edu/sites/default/files/YM_working_group.pdf)
 
 - [VP ≠ VNP](https://github.com/openai/math/blob/main/lean/OAI/Computability/VPVNP/ClassSeparation.lean) (and [good explanation](https://www.youtube.com/watch?v=RPGa7u-Syo0))
-- [the riemann handbook](https://github.com/tamnd/riemann-handbook)
+
+- [Post-Quantum / Lattice Cryptography](https://github.com/anthropics/formal-math/tree/main/lattices?utm_source=chatgpt.com) (along with [Cloudflare's notes on the results](https://blog.cloudflare.com/pq-is-still-safe/?utm_source=chatgpt.com) and [my own research on Learning With Errors (LWE)](https://paragraph.com/@go-outside/on-simple-private-information-retrieval-experiments?utm_source=chatgpt.com#h-learning-with-errors-lwe), where I explain the concept intuitively).
